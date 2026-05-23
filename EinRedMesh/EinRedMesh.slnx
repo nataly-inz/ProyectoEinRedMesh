@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="EinRedMesh.API/EinRedMesh.API.csproj" Id="73ae9eff-65d2-4b2d-bcd9-2f59e11fe335" />
+  <Project Path="EinRedMesh.Core/EinRedMesh.Core.csproj" />
+  <Project Path="EinRedMesh.Data/EinRedMesh.Data.csproj" Id="9d3c2516-8e1f-49e1-b855-e8823a48e188" />
+</Solution>
